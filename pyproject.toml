@@ -5,7 +5,7 @@ description = "Documentation for SideQuest, an Alliance guild on World of Warcra
 requires-python = ">=3.15,<4.0"
 license = { text = "MIT" }
 dependencies = [
-  "sphinx==8.2.3",
+  "sphinx==9.2.0",
   "shibuya==2026.7.12",
   "myst-parser==5.1.0",
   "sphinxcontrib-mermaid==2.1.1",
