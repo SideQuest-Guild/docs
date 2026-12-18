@@ -9,6 +9,16 @@ You can read it in two places:
 - **The site:** [sidequest-guild.com/market](https://sidequest-guild.com/market/) has the full
   report. Sign in first. Only guild members can see it.
 
+Select an item name to see its stats and set a price alert. If you have the terminal beta
+role, select **Chart** beside the name in Discord or on the site to see price history for
+the report's auction house. On an item page, select **Price chart** or choose a specific
+house in the price table.
+
+On a terminal chart, select a date below the graph to see what happened and the nearest
+recorded price. Diamonds mark game launches and holidays. Dots mark US raid resets.
+Select the event name in the explanation to read Blizzard's announcement. An event can
+coincide with a price change without causing it.
+
 ## Where the numbers come from
 
 The numbers come from one Alliance auction house, the one most of the guild uses. Prices on
