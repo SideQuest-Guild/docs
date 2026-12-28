@@ -11,7 +11,7 @@ dependencies = [
   "sphinxcontrib-mermaid==2.1.1",
   "sphinx-design==0.7.0",
   "sphinx-autoapi==3.9.0",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
   "astroid==4.3.4",
   "sphinx-copybutton==0.5.2",
   "sphinx-iconify==0.3.0",
