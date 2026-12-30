@@ -67,9 +67,8 @@ Select **PUG group** to bring in outside players who aren't in the guild. `#lfg`
 invite link to share with them; anyone who joins through it sees your group's channel,
 `#guest-chat`, `#pull-reviews`, `#class-halls` and `#dungeons-and-raids`. They can see who's in
 The Tavern and Goldshire Basement, but can't join. When the group ends they lose its channel but
-stay in the server as guests, and the link to your next group lets them back in. Anyone who has
-signed the ledger sees the same. A guest who wants to join the guild can select **Join the
-guild** in `#guest-chat`.
+stay in the server as guests, and the link to your next group lets them back in. A guest who
+wants to join the guild can select **Join the guild** in `#guest-chat`.
 
 ## Class halls
 
