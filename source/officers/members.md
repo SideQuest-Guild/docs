@@ -55,6 +55,19 @@ fills them in then.
 This does the same thing as confirming them on the website or in the addon; whichever you use
 first updates the notice.
 
+For a PUG player or a friend who isn't joining the guild, select **Keep as guest**. They keep the
+guest channels, and the notice says who decided. **Approve** still works if they join later.
+
+## When a guest wants to join
+
+A guest selects **Join the guild** in `#guest-chat` and gives their character. The request shows
+up in `#officer-chat`.
+
+1. Invite the character in game.
+2. Select **Confirm in guild** on the request.
+
+If they've linked Battle.net, being on the guild roster confirms them without step 2.
+
 ## Recruiting
 
 Applicants and trials show up on the Officers page's **Recruiting** tab, and on the addon

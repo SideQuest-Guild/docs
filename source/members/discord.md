@@ -64,9 +64,10 @@ what the group is doing. It shows under the channel's name in the voice list, so
 what each group is running before they join.
 
 Select **PUG group** to bring in outside players who aren't in the guild. `#lfg` gives you an
-invite link to share with them; anyone who joins through it sees only your group's channel and
-`#sign-the-ledger`. The bot removes anyone who hasn't signed in or been confirmed within 30
-minutes of the group ending, so tell them to sign in if they want to stick around.
+invite link to share with them; anyone who joins through it sees your group's channel,
+`#guest-chat` and `#sign-the-ledger`. When the group ends they lose its channel but stay in the
+server as guests, and the link to your next group lets them back in. A guest who wants to join
+the guild can select **Join the guild** in `#guest-chat`.
 
 ## Class halls
 

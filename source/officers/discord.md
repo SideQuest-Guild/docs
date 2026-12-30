@@ -13,7 +13,7 @@ sees what under Server Settings, Integrations. A setting saves to the API at onc
 | `/lootlog channel` | Manage Server | Picks where council loot decisions are posted, with their reasons. |
 | `/announcements channel` | Manage Server | Picks where announcements from the game and the website are posted. |
 | `/foreverfeed channel` | Manage Server | Picks where WoW: Forever news from Blizzard and Wowhead is posted. A new channel gets the latest three first. |
-| `/signups channel` | Manage Server | Picks where new sign-ins are posted, each with an **Approve** button. |
+| `/signups channel` | Manage Server | Picks where new sign-ins are posted, each with **Approve** and **Keep as guest** buttons. |
 | `/guestwelcome post <channel>` | Manage Server | Posts and pins the **Start here** button. |
 | `/linkroles site`, `battlenet`, `gate`, `roster` | Manage Server | Picks the four roles that come from the website. |
 | `/away role <role>` | Manage Server | Picks the away role. |
@@ -31,9 +31,8 @@ sees what under Server Settings, Integrations. A setting saves to the API at onc
 ::::{note}
 To let members start PUG groups: create a Discord role that can see nothing but
 `#sign-the-ledger`, then pick it with `/lfg pugrole`. The bot also needs **Manage Roles** (to
-grant the PUG role and each group's own temporary role), **Create Invite** (to make the invite
-link a PUG group's owner shares) and **Kick Members** (to remove anyone who hasn't signed in or
-been confirmed 30 minutes after their group ends).
+grant the PUG role and each group's own temporary role) and **Create Invite** (to make the invite
+link a PUG group's owner shares). Players who came for a group stay as guests when it ends.
 ::::
 
 :::{note}
