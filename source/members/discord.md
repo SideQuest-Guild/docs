@@ -70,6 +70,9 @@ The Tavern and Goldshire Basement, but can't join. When the group ends they lose
 stay in the server as guests, and the link to your next group lets them back in. A guest who
 wants to join the guild can select **Join the guild** in `#guest-chat`.
 
+People who signed the ledger but aren't in the guild can look around the same way: the bot gives
+them the **Guest** role, and takes it away within a minute of them joining the guild.
+
 ## Class halls
 
 Pick your class in `#choose-your-class` to join that class's post in `#class-halls`.

@@ -45,6 +45,7 @@ The site and the bot grant and remove these on their own.
 | Away on a Quest | You marked away dates on your [account page](account.md) that include today. |
 | Level roles (Lv 5 · Wayfarer through Lv 50 · Legend) | Chat, voice, event and `#lfg` group XP levels you up; the matching role comes on its own. You hold only your highest one: reaching the next level role replaces the last. See [Discord channels and roles](discord.md#chat-levels). |
 | Class roles | Pick your class in `#choose-your-class`; it's a self-select role menu, and picking one also adds you to that class's post in `#class-halls`. |
+| Guest | You signed the ledger but aren't in the guild. You can read `#class-halls`, `#dungeons-and-raids` and `#pull-reviews`, and see who's in The Tavern and Goldshire Basement. It goes away when you join the guild. |
 | PUG | An outside player who joined a [PUG group](discord.md) with its invite link. You see that group's channel and the [guest channels](discord.md). When the group ends you stay as a guest. It goes away once you sign the ledger or a Quest Master confirms you, since either opens more. |
 | Server Booster | Discord's own role for anyone boosting the server. |
 
